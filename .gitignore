@@ -1,0 +1,54 @@
+# WIP Files
+actions/custom_ru/
+actions/custom/duelAi.js
+
+# Development Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE Files
+.vscode/settings.json
+.idea/
+*.sublime-*
+.kiro/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Backup Files
+*.backup
+*.orig
+
+# Test Files
+test_*
+*_test.*
+
+# Documentation Drafts
+DRAFT_*
+*_DRAFT.*
+
+# Personal Notes
+notes.txt
+TODO.txt
+personal_*
+
+# Temporary Mod Files
+*.mod.bak
+*.gui.bak
+*.txt.bak

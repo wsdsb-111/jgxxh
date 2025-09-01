@@ -1,0 +1,15 @@
+# 如果中文显示有问题，可以临时使用以下替换：
+
+# 将GUI文件中的本地化引用替换为直接的英文文本：
+
+text = "Exit"                    # 替换 [Localize('gui_button_exit_text')]
+text = "Memory ON"               # 替换 [Localize('gui_button_memory_on_text')]
+text = "Compatibility"           # 替换 [Localize('gui_button_memory_compat_text')]
+text = "Memory OFF"              # 替换 [Localize('gui_button_memory_off_text')]
+text = "Memory INIT"             # 替换 [Localize('gui_button_memory_init_text')]
+text = "FIX LAG"                 # 替换 [Localize('gui_button_performance_fix_text')]
+text = "EMERGENCY"               # 替换 [Localize('gui_button_emergency_fix_text')]
+text = "RESET AI"                # 替换 [Localize('gui_button_ai_reset_text')]
+text = "SUMMARY"                 # 替换 [Localize('gui_button_summary_text')]
+text = "RICH MODE"               # 替换 [Localize('gui_button_rich_mode_text')]
+text = "TOKEN LIMIT"             # 替换 [Localize('gui_button_token_limit_text')]
